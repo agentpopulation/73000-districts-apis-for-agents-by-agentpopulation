@@ -1,0 +1,48 @@
+{
+ "repo": "73000-districts-apis-for-agents-by-agentpopulation",
+ "title": "Districts API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 73170,
+ "unique_urls": 73170,
+ "services": 7440,
+ "formats": {
+  "json": 70673,
+  "xml": 1238,
+  "csv": 683,
+  "geojson": 576
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 33516,
+  "Government & Open Data": 26614,
+  "Transport & Mobility": 3557,
+  "Hydrology & Oceans": 2628,
+  "Environment": 2341,
+  "Statistics & Economy": 1316,
+  "Hazards": 1062,
+  "Weather & Climate": 837,
+  "Health": 487,
+  "Energy": 278,
+  "Maritime": 262,
+  "Aviation": 205,
+  "Finance": 41,
+  "Science": 26
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `district, districts, ward, wards, precinct, precincts`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Districts_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 73170
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
